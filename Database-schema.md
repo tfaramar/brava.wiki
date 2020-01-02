@@ -35,6 +35,8 @@
 | updated_at | datetime     |    not null |
 | distance | string     |    not null |
 | elevation | string     |    not null |
+| total_time | string     |    not null |
+| personal_record | boolean    |   includes: [true, false]|
 
 ### Kudos
 
@@ -48,11 +50,11 @@
 
 * index on `[user_id, workout_id], unique: true`
 
-### Friends
+### Followers
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id      | integer | not null, primary key |
+| user_id      | integer | not null, foreign key |
+| follower_id      | integer | not null, foreign key |
 
