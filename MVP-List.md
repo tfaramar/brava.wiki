@@ -25,6 +25,7 @@ Designed by athletes, Strava is an application that allows runners and cyclists 
 
    * Show page for each activity
    * Show stats for each activity
+   * Indicate if activity is a personal record
    * If activity contains route, show graph of elevation change over time
 8. Followers
 
