@@ -19,17 +19,17 @@
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
+| more      | info | to come |
+| work      | in      |   progress |
 | zebra stripes | are neat      |    $1 |
 
-### Workouts
+### Activities
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
 | user_id      | integer | not null, foreign key, indexed |
-| activity | string      |    not null, indexed |
+| type | string      |    not null, indexed |
 | title | string      |    not null |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
@@ -44,11 +44,11 @@
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
 | user_id      | integer | not null, foreign key, indexed |
-| workout_id      | integer     |  not null, foreign key, indexed |
+| activity_id      | integer     |  not null, foreign key, indexed |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 
-* index on `[user_id, workout_id], unique: true`
+* index on `[user_id, activity_id], unique: true`
 
 ### Followers
 
