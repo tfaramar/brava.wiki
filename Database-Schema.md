@@ -10,7 +10,7 @@
 | password_digest | string      |    not null |
 | session_token | string      |    not null, unique, indexed |
 | location | string      |    not null |
-| image_url | string      |     |
+| img_url | string      |     |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 
