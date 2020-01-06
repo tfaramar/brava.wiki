@@ -1,4 +1,3 @@
-## Database Schema
 
 ### Users
 
