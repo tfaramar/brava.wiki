@@ -15,11 +15,11 @@
     routes: {
     }
   },
-  errors: {
-    login: ["Please enter valid credentials."]
-  },
   session: { 
     currentUser: 21 
+  },
+  errors: {
+    login: ["Please enter valid credentials."]
   },
   ui: { 
     isLoading: true/false 
