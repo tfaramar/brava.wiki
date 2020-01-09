@@ -31,17 +31,17 @@ kudos
 
 ## Frontend Routes
 
-/ - splash page if logged out
-/ - dashboard if logged in
+* / - splash page if logged out
+* / - dashboard if logged in
 
-/login
-/signup
+* /login
+* /signup
 
-/athletes/:user_id - users profile
+* /athletes/:user_id - users profile
 
-/routes
-/routes/new
-/routes/:route_id
+* /routes
+* /routes/new
+* /routes/:route_id
 
-/activities/new
-/activities/:activity_id
+* /activities/new
+* /activities/:activity_id
