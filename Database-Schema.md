@@ -29,13 +29,14 @@
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
 | user_id      | integer | not null, foreign key, indexed |
-| type | string      |    not null, indexed |
+| type | integer      |    not null, indexed |
 | title | string      |    not null |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 | distance | string     |    not null |
 | elevation | string     |    not null |
-| total_time | string     |    not null |
+| elapsed_time | string     |    not null |
+| coordinates | string     |     |
 | personal_record | boolean    |   includes: [true, false]|
 
 ### Kudos
