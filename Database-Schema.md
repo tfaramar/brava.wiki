@@ -41,7 +41,7 @@
 | elevation | integer     |    not null, default: 0 |
 | elapsed_time | integer     |    not null, default: 0 |
 | route_id | integer    |  optional   |
-| personal_record | boolean    |   includes: [true, false]|
+| personal_record | boolean    |   not null, default: false |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 
