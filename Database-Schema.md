@@ -45,6 +45,7 @@
 
 * activity stats will default to 0
 * pace will be calculated in the model
+* type integer will be translated to activity string in model
 * `elapsed_time` will be represented in seconds
 
 ### Kudos
