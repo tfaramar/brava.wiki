@@ -14,7 +14,7 @@ session
 * DELETE /api/session - log out
 
 routes
-* GET /api/routes - returns all routes
+* GET /api/:user_id/routes - returns all routes created by specified user
 * GET /api/route/:id - return route
 * POST /api/routes - create new route
 * PATCH /api/routes/:id - edit route
