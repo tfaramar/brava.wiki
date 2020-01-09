@@ -17,6 +17,7 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_many :activities`
 
 ### Routes
 
@@ -47,6 +48,8 @@
 * pace will be calculated in the model
 * type integer will be translated to activity string in model
 * `elapsed_time` will be represented in seconds
+* `has_many :kudos`
+* `belongs_to :user` 
 
 ### Kudos
 
@@ -61,7 +64,7 @@
 * index on `[user_id, activity_id], unique: true`
 * a user can "give kudos to" any activity, including their own
 
-### Followers
+### Follows
 
 | column name        | data type           | details  |
 | ------------- |:-------------:| -----:|
@@ -72,5 +75,5 @@
 | updated_at | datetime     |    not null |
 
 * index on `[user_id, follower_id], unique: true`
-* both `user_id` and `follower_id` reference Users
+* both `user_id` and `follower_id` reference users
 
