@@ -9,11 +9,14 @@
 | email | string      |    not null, unique, indexed |
 | password_digest | string      |    not null |
 | session_token | string      |    not null, unique, indexed |
-| city | string      |    not null |
-| state | string      |    not null |
-| country | string      |    not null |
+| city | string      |    optional |
+| state | string      |    optional |
+| country | string      |    optional |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
+
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ### Routes
 
@@ -21,7 +24,8 @@
 | ------------- |:-------------:| -----:|
 | more      | info | to come |
 | work      | in      |   progress |
-| zebra stripes | are neat      |    $1 |
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
 
 ### Activities
 
@@ -31,13 +35,17 @@
 | user_id      | integer | not null, foreign key, indexed |
 | type | integer      |    not null, indexed |
 | title | string      |    not null |
+| distance | integer     |    not null, default: 0 |
+| elevation | integer     |    not null, default: 0 |
+| elapsed_time | integer     |    not null, default: 0 |
+| route_id | integer    |  optional   |
+| personal_record | boolean    |   includes: [true, false]|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
-| distance | string     |    not null |
-| elevation | string     |    not null |
-| elapsed_time | string     |    not null |
-| coordinates | string     |     |
-| personal_record | boolean    |   includes: [true, false]|
+
+* activity stats will default to 0
+* pace will be calculated in the model
+* elapsed_time will be represented in seconds
 
 ### Kudos
 
@@ -50,6 +58,7 @@
 | updated_at | datetime     |    not null |
 
 * index on `[user_id, activity_id], unique: true`
+* a user can "give kudos to" any activity, including their own
 
 ### Followers
 
@@ -58,4 +67,9 @@
 | id      | integer | not null, primary key |
 | user_id      | integer | not null, foreign key |
 | follower_id      | integer | not null, foreign key |
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
+
+* index on `[user_id, follower_id], unique: true`
+* both `user_id` and `follower_id` reference Users
 
