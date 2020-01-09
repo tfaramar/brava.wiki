@@ -12,6 +12,7 @@
 | city | string      |    optional |
 | state | string      |    optional |
 | country | string      |    optional |
+| start_time | timestamp    |    not null |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 
