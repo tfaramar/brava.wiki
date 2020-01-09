@@ -5,7 +5,8 @@ HTML
 API endpoints
 
 users
-* GET /api/users - returns user information
+* GET /api/users/:id - returns user information
+* PATCH /api/users/:id - edit user information
 * POST /api/users - sign up
 
 session
@@ -14,11 +15,14 @@ session
 
 routes
 * GET /api/routes - returns all routes
+* GET /api/route/:id - return route
 * POST /api/routes - create new route
+* PATCH /api/routes/:id - edit route
 
 activities
 * GET /api/activities/:activity_id - returns activity information
-* POST /api/activities - create new activity *should user id be part of endpoint?
+* POST /api/activities - create new activity
+* PATCH /api/activities/:activity_id - edit activity
 * DELETE /api/activities/:activity_id - delete activity
 
 kudos
@@ -27,20 +31,17 @@ kudos
 
 ## Frontend Routes
 
-/ - landing page
+/ - splash page if logged out
+/ - dashboard if logged in
 
 /login
-
 /signup
 
 /athletes/:user_id - users profile
 
-/dashboard - users workout feed
-
 /routes
-
 /routes/new
-
 /routes/:route_id
 
+/activities/new
 /activities/:activity_id
